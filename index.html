@@ -42,7 +42,7 @@
 <h3>e) Network Access &amp; Third-Party Data</h3>
 <p><strong>Purpose:</strong> Internet access is used for the map, weather, speed limits, and the optional license check. The app makes the following requests, and no others:</p>
 <ul>
-<li><strong>Map tiles and fonts</strong> - requested from the VersaTiles public tile service. If you choose the satellite style, imagery is requested from Esri's ArcGIS World Imagery service. These requests contain only the geographic area visible on the map and carry no user or device identifiers. Tiles may be cached on the device.</li>
+<li><strong>Map tiles and fonts</strong> - requested from the VersaTiles public tile service. If you choose the satellite style, imagery is requested from Esri's ArcGIS World Imagery service. If you turn on the terrain (hillshade) layer, elevation tiles are requested from the public AWS Open Data terrain tiles (Amazon S3). These requests contain only the geographic area visible on the map and carry no user or device identifiers. Tiles may be cached on the device.</li>
 <li><strong>Weather</strong> - when the weather feature or widget is on, your coordinates, rounded to four decimal places (about 10 meters), are sent to <a href="https://open-meteo.com">Open-Meteo</a>, or to <a href="https://api.met.no">MET Norway</a> as a fallback. The request contains only latitude and longitude. Both services are free, open, and need no API key or account.</li>
 <li><strong>Speed limits</strong> - when the speed limit sign is on, approximate coordinates, rounded to a grid of about 110 meters, are sent to a public OpenStreetMap data service (<a href="https://overpass-api.de">Overpass API</a>, with <a href="https://overpass.private.coffee">overpass.private.coffee</a> and <a href="https://maps.mail.ru/osm/tools/overpass/">maps.mail.ru</a> as fallbacks). Results are cached on the device for a few minutes. The sign is off by default.</li>
 <li><strong>License</strong> - only after you enter a license key. See section 1(f).</li>
@@ -95,7 +95,7 @@
 <ul>
 <li><strong>Weather providers</strong> (Open-Meteo, MET Norway): coordinates, to return local conditions.</li>
 <li><strong>Speed limit services</strong> (Overpass API servers): approximate coordinates, to return posted limits.</li>
-<li><strong>Map providers</strong> (VersaTiles, Esri): the visible map area, to return tiles.</li>
+<li><strong>Map providers</strong> (VersaTiles, Esri, AWS terrain tiles): the visible map area, to return tiles.</li>
 <li><strong>YooKassa</strong>: your email and payment, to process the purchase and issue the receipt.</li>
 <li><strong>Android and Google Play services</strong>: location and place names, as described in section 1.</li>
 <li><strong>Legal requirements:</strong> we may disclose information if required by law or in response to valid requests by public authorities.</li>
